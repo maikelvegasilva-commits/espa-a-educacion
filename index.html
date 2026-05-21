@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rey Ardid | Proyecto Educativo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">REY ARDID</div>
+        <ul>
+            <li><a href="#equipo">Equipo</a></li>
+            <li><a href="#sistema">Sistema</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio">
+        <h1>REY ARDID</h1>
+        <p class="subtitle">"No venimos a cambiar el mundo... solo a aprobar."</p>
+        <button id="like-btn" onclick="darLike()">❤️ <span id="like-count">1240</span></button>
+    </header>
+
+    <main class="container">
+        <section id="equipo">
+            <h2>Nuestro Equipo</h2>
+            <div class="grid">
+                <div class="card"><h3>Maikel Vega</h3><p>Líder del grupo.</p></div>
+                <div class="card"><h3>Alexander Paiz</h3><p>Portavoz.</p></div>
+                <div class="card"><h3>Marcos Filgaira</h3><p>Planificador.</p></div>
+                <div class="card"><h3>Jorge de Lucas</h3><p>Ayudante de planificación.</p></div>
+            </div>
+        </section>
+
+        <section id="sistema">
+            <h2>Sistema Educativo</h2>
+            <div class="grid-dafo">
+                <div class="dafo-item"><h3>Etapas</h3><p>Organizado por ciclos: Primaria, ESO y Bachillerato/FP.</p></div>
+                <div class="dafo-item"><h3>Acceso (EvAU)</h3><p>La clave para la entrada a la educación superior.</p></div>
+            </div>
+        </section>
+
+        <section id="catalogo">
+            <h2>Catálogo de Servicios</h2>
+            <div class="grid">
+                <div class="product-card">
+                    <h3>Educación Pública</h3>
+                    <p>Acceso gratuito con cobertura nacional y gestión de becas.</p>
+                    <span class="price">0.00 €</span>
+                    <button class="btn">Contratar</button>
+                </div>
+                <div class="product-card">
+                    <h3>Asesoría EBAU</h3>
+                    <p>Preparación intensiva para asegurar tu nota de acceso.</p>
+                    <span class="price">25.00 €</span>
+                    <button class="btn">Contratar</button>
+                </div>
+                <div class="product-card">
+                    <h3>Planificación</h3>
+                    <p>Calendario de estudio personalizado y optimización.</p>
+                    <span class="price">15.00 €</span>
+                    <button class="btn">Contratar</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>¿Tienes dudas? Escríbenos a: maikelvegasilva@gmail.com</p>
+        </section>
+    </main>
+
+    <script>
+        function darLike() {
+            let count = document.getElementById('like-count');
+            count.innerText = parseInt(count.innerText) + 1;
+            const btn = document.getElementById('like-btn');
+            btn.classList.add('pop');
+            setTimeout(() => btn.classList.remove('pop'), 200);
+        }
+    </script>
+</body>
+</html>
